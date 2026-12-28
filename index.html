@@ -39,7 +39,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="src/output.css" />
@@ -48,540 +48,346 @@
   <body class="bg-cream text-ink font-sans antialiased">
     <!-- Nav -->
     <nav
-      class="fixed top-0 left-0 right-0 z-50 bg-cream/90 backdrop-blur-sm border-b border-ink/10"
+      aria-label="Main"
+      class="fixed inset-x-3 top-4 z-50 mx-auto flex max-w-2xl items-center justify-between gap-4 rounded-full border border-ink/10 bg-white/80 px-4 py-3 shadow-sm backdrop-blur-md sm:top-6 sm:px-6"
     >
-      <div
-        class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between"
-      >
-        <span class="font-serif text-lg tracking-tight">KL</span>
-        <div class="flex gap-4 sm:gap-8 text-xs min-[360px]:text-sm text-muted">
-          <a
-            href="#about"
-            class="nav-link hidden sm:inline hover:text-ink transition-colors"
-            >About</a
-          >
-          <a
-            href="#experience"
-            class="nav-link hover:text-ink transition-colors"
-            >Experience</a
-          >
-          <a href="#skills" class="nav-link hover:text-ink transition-colors"
-            >Skills</a
-          >
-          <a href="#projects" class="nav-link hover:text-ink transition-colors"
-            >Projects</a
-          >
-          <a href="#contact" class="nav-link hover:text-ink transition-colors"
-            >Contact</a
-          >
-        </div>
+      <a href="#top" aria-label="Back to top" class="font-display text-lg font-bold leading-none tracking-tight">KL</a>
+      <div class="flex gap-3 text-xs font-medium min-[360px]:gap-4 min-[360px]:text-sm sm:gap-7">
+        <a href="#about" class="hidden transition-colors hover:text-muted sm:inline">About</a>
+        <a href="#experience" class="transition-colors hover:text-muted">Experience</a>
+        <a href="#skills" class="transition-colors hover:text-muted">Skills</a>
+        <a href="#projects" class="transition-colors hover:text-muted">Projects</a>
+        <a href="#contact" class="transition-colors hover:text-muted">Contact</a>
       </div>
     </nav>
 
-    <!-- Hero -->
-    <section
-      class="relative w-full h-screen flex flex-col items-center justify-center"
-    >
-      <div
-        class="max-w-4xl px-6 hero-content flex flex-col items-center text-center"
-      >
-        <p
-          class="text-ink text-sm font-medium tracking-widest uppercase mb-6 reveal"
-        >
-          Hi, My name is
-        </p>
-        <h1
-          class="font-serif text-5xl sm:text-6xl md:text-8xl leading-[0.95] tracking-tight mb-8 reveal reveal-delay-1"
-        >
-          Kassandra <em class="not-italic text-muted">Lim</em><br />
-        </h1>
-        <p
-          class="text-xl sm:text-2xl md:text-4xl text-muted font-light leading-relaxed text-balance reveal reveal-delay-2"
-        >
-          Full-Stack Developer
-          <span class="block sm:inline">(Backend-Focused)</span>
-        </p>
-        <div
-          class="flex flex-col items-center gap-5 mt-10 reveal reveal-delay-3"
-        >
-          <div class="flex flex-wrap justify-center gap-3">
-            <a
-              href="#contact"
-              class="bg-ink text-white border border-ink px-6 py-3 text-sm font-medium hover:bg-zinc-700 transition-colors duration-300"
-            >
-              Get in touch
-            </a>
-            <!-- Résumé button: save the PDF at the path below, then remove this comment wrapper.
-            <a
-              href="assets/Kassandra-Lim-Resume.pdf"
-              download
-              class="border border-ink px-6 py-3 text-sm font-medium hover:bg-ink hover:text-white transition-colors duration-300"
-            >
-              Download résumé
-            </a>
-            -->
+    <main id="top">
+      <!-- Hero and About share one gradient panel -->
+      <div class="m-2 rounded-4xl bg-linear-to-b from-lemon via-lemon/40 to-mint/30 sm:m-4">
+        <!-- Hero -->
+        <section class="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-20 pt-32 sm:px-8 lg:grid-cols-[1.35fr_1px_1fr] lg:gap-14 lg:pb-28 lg:pt-48">
+          <div class="reveal">
+            <p class="font-medium text-muted">Hi, my name is</p>
+            <h1 class="mt-3 text-5xl leading-none sm:text-6xl lg:text-7xl">Kassandra Lim</h1>
+            <p class="mt-5 text-xl leading-snug text-muted sm:text-2xl">
+              Full-Stack Developer
+              <span class="whitespace-nowrap">(Backend-Focused)</span>
+            </p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#contact" class="btn btn-primary">Get in touch</a>
+              <!-- Résumé button: save the PDF at the path below, then remove this comment wrapper.
+                <a
+                  href="assets/Kassandra-Lim-Resume.pdf"
+                  download
+                  class="btn btn-outline"
+                >
+                  Download résumé
+                </a>
+                -->
+              <a href="https://github.com/keishiiteru" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                View GitHub
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+            <p class="mt-6 text-sm text-muted">Dasmariñas, Cavite, PH</p>
           </div>
-          <span class="text-sm text-muted">Dasmariñas, Cavite, PH</span>
-        </div>
-      </div>
 
-      <!-- Scroll indicator -->
-      <div
-        class="absolute bottom-10 left-1/2 -translate-x-1/2 flex [@media(max-height:640px)]:hidden flex-col items-center gap-2 text-muted text-xs"
-        aria-hidden="true"
-      >
-        <span class="tracking-widest uppercase">Scroll</span>
-        <div class="w-px h-10 bg-muted/30 animate-pulse"></div>
-      </div>
-    </section>
+          <div class="dash dash-turn" aria-hidden="true"></div>
 
-    <!-- About -->
-    <section id="about" class="border-t border-ink/10 py-24">
-      <div class="max-w-5xl mx-auto px-6">
-        <div class="grid md:grid-cols-3 gap-12 items-start">
-          <div>
-            <span
-              class="text-ink/70 text-xs tracking-widest uppercase font-medium"
-              >01 — About</span
-            >
-          </div>
-          <div class="md:col-span-2 reveal">
-            <h2 class="font-serif text-4xl mb-6 leading-tight max-w-4xl">
-              Building systems that <em>scale and perform</em>
-            </h2>
-            <p class="text-muted leading-relaxed text-lg font-light">
+          <ul class="reveal grid gap-6 sm:grid-cols-2 lg:grid-cols-1">
+            <li class="flex gap-4">
+              <svg class="icon mt-0.5 text-teal" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>
+              <div>
+                <p class="font-medium">API development</p>
+                <p class="mt-0.5 text-sm text-muted">ASP.NET Web API and Laravel.</p>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <svg class="icon mt-0.5 text-teal" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a9 9 0 1 1 16 0M12 14l4-5"/></svg>
+              <div>
+                <p class="font-medium">Backend optimization</p>
+                <p class="mt-0.5 text-sm text-muted">Simpler queries and faster modules.</p>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <svg class="icon mt-0.5 text-teal" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="6" rx="1.5"/><rect x="14" y="14" width="7" height="6" rx="1.5"/><path d="M10 7h4a3 3 0 0 1 3 3v4"/></svg>
+              <div>
+                <p class="font-medium">Workflow automation</p>
+                <p class="mt-0.5 text-sm text-muted">Approvals, orders, and payroll runs.</p>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <svg class="icon mt-0.5 text-teal" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3.5 3.5 0 0 1 0 6.5M18 14.5a6 6 0 0 1 3 5.5"/></svg>
+              <div>
+                <p class="font-medium">Team leadership</p>
+                <p class="mt-0.5 text-sm text-muted">Mentoring and code standards.</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="mx-auto max-w-6xl px-5 pb-16 pt-16 sm:px-8 lg:pb-24 lg:pt-24">
+          <div class="reveal grid gap-6 md:grid-cols-2 md:items-end md:gap-12">
+            <h2 class="text-4xl leading-tight sm:text-5xl sm:leading-tight">Building systems that scale and perform</h2>
+            <p class="text-lg leading-relaxed text-muted">
               I'm a backend-focused full-stack developer with 5+ years of
-              experience building APIs in ASP.NET and Laravel. My work has reduced data
-              inconsistencies by 90%, cut approval delays by 50%, and automated
-              away 80% of manual order handling. I also lead and mentor
-              developers, on teams of up to 10.
+              experience building APIs in ASP.NET and Laravel. I also lead and
+              mentor developers, on teams of up to 10.
             </p>
           </div>
-        </div>
+
+          <!-- Results -->
+          <ul class="dash-cells reveal mt-12 grid rounded-3xl border border-ink/10 bg-white px-6 shadow-md shadow-ink/5 lg:grid-cols-3 lg:px-0">
+            <li>
+              <p class="font-display text-6xl font-semibold tracking-tighter">90%</p>
+              <p class="mt-3 font-medium">Fewer data inconsistencies</p>
+              <p class="mt-0.5 text-sm text-muted">Access management API</p>
+            </li>
+            <li>
+              <p class="font-display text-6xl font-semibold tracking-tighter">50%</p>
+              <p class="mt-3 font-medium">Shorter approval delays</p>
+              <p class="mt-0.5 text-sm text-muted">Multi-approver workflow</p>
+            </li>
+            <li>
+              <p class="font-display text-6xl font-semibold tracking-tighter">80%</p>
+              <p class="mt-3 font-medium">Less manual order handling</p>
+              <p class="mt-0.5 text-sm text-muted">Lazada API integration</p>
+            </li>
+          </ul>
+        </section>
       </div>
-    </section>
 
-    <!-- Experience -->
-    <section
-      id="experience"
-      class="border-t border-ink/10 py-24 bg-ink text-cream"
-    >
-      <div class="max-w-5xl mx-auto px-6">
-        <div class="grid md:grid-cols-3 gap-12 items-start">
-          <!-- Section Number -->
-          <div>
-            <h2
-              class="text-white/70 text-xs tracking-widest uppercase font-medium"
-            >
-              02 — Experience
-            </h2>
-          </div>
+      <!-- Experience -->
+      <section id="experience" class="m-2 rounded-4xl bg-ink text-cream sm:m-4">
+        <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+          <h2 class="reveal text-4xl leading-tight sm:text-5xl">Work experience</h2>
 
-          <!-- Experience Items -->
-          <div class="md:col-span-2 space-y-16">
-            <!-- Lead Developer -->
-            <div class="job-item reveal">
-              <!-- Header -->
-              <div
-                class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 sm:gap-4 mb-2"
-              >
-                <h3 class="font-serif text-2xl text-cream">Lead Developer</h3>
-                <span class="text-sm text-cream/50 font-light whitespace-nowrap"
-                  >Jun 2024 – Present</span
-                >
+          <!-- Lead Developer -->
+          <article class="reveal mt-14 lg:mt-16">
+            <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+              <h3 class="text-2xl">
+                Lead Developer
+                <span class="block text-lg font-medium text-mint sm:ml-2 sm:inline">Cognitif Incorporated</span>
+              </h3>
+              <p class="whitespace-nowrap text-sm text-cream/75">Jun 2024 – Present</p>
+            </div>
+            <div class="dash-cells mt-5 grid rounded-3xl border border-cream/15 bg-cream/5 px-6 lg:grid-cols-3 lg:px-0">
+              <div>
+                <h4 class="font-semibold">Payroll Benefit Distribution</h4>
+                <p class="mt-2 text-sm leading-relaxed text-cream/80">Developed a client-requested service charge module for the payroll system that shares out employee benefits. Each distribution run is processed for a selected payroll cut-off, which makes paying out benefits much simpler.</p>
               </div>
+              <div>
+                <h4 class="font-semibold">Performance Optimization</h4>
+                <p class="mt-2 text-sm leading-relaxed text-cream/80">Created a shared C# function in ASP.NET Web API for looking up employee details, with or without pagination. Reusing it across modules simplified queries and improved performance by <strong class="font-semibold text-lemon">30–40%</strong>.</p>
+              </div>
+              <div>
+                <h4 class="font-semibold">Team Leadership &amp; Code Quality</h4>
+                <p class="mt-2 text-sm leading-relaxed text-cream/80">Led a team of 10, and now a team of 4 following a reorganization. Mentoring developers and upholding code standards has raised code quality and led to fewer repeat defects in feature releases.</p>
+              </div>
+            </div>
+          </article>
 
-              <!-- Company -->
-              <p class="text-cream/70 text-sm font-medium tracking-wide mb-6">
-                Cognitif Incorporated
-              </p>
+          <!-- Backend Developer -->
+          <article class="reveal mt-14 lg:mt-16">
+            <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+              <h3 class="text-2xl">
+                Backend Developer
+                <span class="block text-lg font-medium text-mint sm:ml-2 sm:inline">Cognitif Incorporated</span>
+              </h3>
+              <p class="whitespace-nowrap text-sm text-cream/75">Jul 2022 – Jun 2024</p>
+            </div>
+            <div class="dash-cells mt-5 grid rounded-3xl border border-cream/15 bg-cream/5 px-6 lg:grid-cols-3 lg:px-0">
+              <div>
+                <h4 class="font-semibold">Access Management System</h4>
+                <p class="mt-2 text-sm leading-relaxed text-cream/80">Designed a central access management API in ASP.NET Web API to take the place of manual SQL updates, cutting data inconsistencies and human error by <strong class="font-semibold text-lemon">90%</strong>.</p>
+              </div>
+              <div>
+                <h4 class="font-semibold">Employee Product Enhancement</h4>
+                <p class="mt-2 text-sm leading-relaxed text-cream/80">Refined the ASP.NET Web API functions behind employee profiles and records, and introduced new APIs that make the product easier to use.</p>
+              </div>
+              <div>
+                <h4 class="font-semibold">Workflow Automation</h4>
+                <p class="mt-2 text-sm leading-relaxed text-cream/80">Added multi-approver support for filings to the Workflow Product in ASP.NET Web API. Approval delays dropped by <strong class="font-semibold text-lemon">50%</strong>, and teams can track requests more easily.</p>
+              </div>
+            </div>
+          </article>
 
-              <!-- Achievements -->
-              <ul class="space-y-4">
-                <!-- Achievement 1 -->
-                <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
-                  <div>
-                    <h4 class="text-cream/90 text-sm font-semibold mb-1">
-                      Payroll Benefit Distribution
-                    </h4>
-                    <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Developed a client-requested service charge module for the
-                      payroll system that shares out employee benefits. Each
-                      distribution run is processed for a selected payroll
-                      cut-off, which makes paying out benefits much simpler.
-                    </p>
-                  </div>
-                </li>
+          <!-- Web Developer -->
+          <article class="reveal mt-14 lg:mt-16">
+            <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+              <h3 class="text-2xl">
+                Web Developer
+                <span class="block text-lg font-medium text-mint sm:ml-2 sm:inline">McLink Copy Services</span>
+              </h3>
+              <p class="whitespace-nowrap text-sm text-cream/75">Jan 2021 – Jul 2022</p>
+            </div>
+            <div class="dash-cells mt-5 grid rounded-3xl border border-cream/15 bg-cream/5 px-6 lg:grid-cols-3 lg:px-0">
+              <div>
+                <h4 class="font-semibold">Third-Party API Integration</h4>
+                <p class="mt-2 text-sm leading-relaxed text-cream/80">Connected Lazada's API to a Laravel system so orders are processed automatically, cutting manual handling by <strong class="font-semibold text-lemon">80%</strong> and making daily operations more efficient.</p>
+              </div>
+              <div>
+                <h4 class="font-semibold">Portal Modernization</h4>
+                <p class="mt-2 text-sm leading-relaxed text-cream/80">Redeveloped the company portal in Laravel, Bootstrap, and jQuery, giving employees a modern interface that is easier to use.</p>
+              </div>
+              <div>
+                <h4 class="font-semibold">Backend Reliability</h4>
+                <p class="mt-2 text-sm leading-relaxed text-cream/80">Made the Laravel backend more stable by debugging issues, optimizing code, and resolving problems in production.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
 
-                <!-- Achievement 2 -->
-                <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
-                  <div>
-                    <h4 class="text-cream/90 text-sm font-semibold mb-1">
-                      Performance Optimization
-                    </h4>
-                    <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Created a shared C# function in ASP.NET Web API for
-                      looking up employee details, with or without pagination.
-                      Reusing it across modules simplified queries and improved
-                      performance by <span class="text-cream/80 font-medium">30–40%</span>.
-                    </p>
-                  </div>
-                </li>
-
-                <!-- Achievement 3 -->
-                <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
-                  <div>
-                    <h4 class="text-cream/90 text-sm font-semibold mb-1">
-                      Team Leadership &amp; Code Quality
-                    </h4>
-                    <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Led a team of 10, and now a team of 4 following a
-                      reorganization. Mentoring developers and upholding code
-                      standards has raised code quality and led to fewer repeat
-                      defects in feature releases.
-                    </p>
-                  </div>
-                </li>
+      <!-- Skills -->
+      <section id="skills" class="mx-auto max-w-6xl px-7 py-20 sm:px-12 lg:py-28 xl:px-8">
+        <h2 class="reveal text-center text-4xl leading-tight sm:text-5xl">Skills</h2>
+        <div class="mt-10 lg:mt-14">
+          <div class="dash hidden lg:block" aria-hidden="true"></div>
+          <div class="dash-cells grid lg:grid-cols-2">
+            <div class="reveal">
+              <h3 class="flex items-center gap-2.5 text-lg">
+                <svg class="icon text-teal" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
+                Backend
+              </h3>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li class="skill-tag">ASP.NET Web API</li>
+                <li class="skill-tag">Laravel</li>
               </ul>
             </div>
-
-            <!-- Backend Developer -->
-            <div class="job-item reveal reveal-delay-1">
-              <!-- Header -->
-              <div
-                class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 sm:gap-4 mb-2"
-              >
-                <h3 class="font-serif text-2xl text-cream">
-                  Backend Developer
-                </h3>
-                <span class="text-sm text-cream/50 font-light whitespace-nowrap"
-                  >Jul 2022 – Jun 2024</span
-                >
-              </div>
-
-              <!-- Company -->
-              <p class="text-cream/70 text-sm font-medium tracking-wide mb-6">
-                Cognitif Incorporated
-              </p>
-
-              <!-- Achievements -->
-              <ul class="space-y-4">
-                <!-- Achievement 1 -->
-                <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
-                  <div>
-                    <h4 class="text-cream/90 text-sm font-semibold mb-1">
-                      Access Management System
-                    </h4>
-                    <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Designed a central access management API in ASP.NET Web
-                      API to take the place of manual SQL updates, cutting data
-                      inconsistencies and human error by <span class="text-cream/80 font-medium">90%</span>.
-                    </p>
-                  </div>
-                </li>
-
-                <!-- Achievement 2 -->
-                <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
-                  <div>
-                    <h4 class="text-cream/90 text-sm font-semibold mb-1">
-                      Employee Product Enhancement
-                    </h4>
-                    <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Refined the ASP.NET Web API functions behind employee
-                      profiles and records, and introduced new APIs that make
-                      the product easier to use.
-                    </p>
-                  </div>
-                </li>
-
-                <!-- Achievement 3 -->
-                <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
-                  <div>
-                    <h4 class="text-cream/90 text-sm font-semibold mb-1">
-                      Workflow Automation
-                    </h4>
-                    <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Added multi-approver support for filings to the Workflow
-                      Product in ASP.NET Web API. Approval delays dropped by
-                      <span class="text-cream/80 font-medium">50%</span>, and teams can track requests more easily.
-                    </p>
-                  </div>
-                </li>
-              </ul>
-            </div>
-
-            <!-- Web Developer -->
-            <div class="job-item reveal reveal-delay-2">
-              <!-- Header -->
-              <div
-                class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 sm:gap-4 mb-2"
-              >
-                <h3 class="font-serif text-2xl text-cream">Web Developer</h3>
-                <span class="text-sm text-cream/50 font-light whitespace-nowrap"
-                  >Jan 2021 – Jul 2022</span
-                >
-              </div>
-
-              <!-- Company -->
-              <p class="text-cream/70 text-sm font-medium tracking-wide mb-6">
-                McLink Copy Services
-              </p>
-
-              <!-- Achievements -->
-              <ul class="space-y-4">
-                <!-- Achievement 1 -->
-                <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
-                  <div>
-                    <h4 class="text-cream/90 text-sm font-semibold mb-1">
-                      Third-Party API Integration
-                    </h4>
-                    <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Connected Lazada's API to a Laravel system so orders are
-                      processed automatically, cutting manual handling by <span class="text-cream/80 font-medium">80%</span>
-                      and making daily operations more efficient.
-                    </p>
-                  </div>
-                </li>
-
-                <!-- Achievement 2 -->
-                <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
-                  <div>
-                    <h4 class="text-cream/90 text-sm font-semibold mb-1">
-                      Portal Modernization
-                    </h4>
-                    <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Redeveloped the company portal in Laravel, Bootstrap, and
-                      jQuery, giving employees a modern interface that is easier
-                      to use.
-                    </p>
-                  </div>
-                </li>
-
-                <!-- Achievement 3 -->
-                <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
-                  <div>
-                    <h4 class="text-cream/90 text-sm font-semibold mb-1">
-                      Backend Reliability
-                    </h4>
-                    <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Made the Laravel backend more stable by debugging issues,
-                      optimizing code, and resolving problems in production.
-                    </p>
-                  </div>
-                </li>
+            <div class="reveal">
+              <h3 class="flex items-center gap-2.5 text-lg">
+                <svg class="icon text-teal" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>
+                Programming Languages
+              </h3>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li class="skill-tag">C#</li>
+                <li class="skill-tag">PHP</li>
+                <li class="skill-tag">JavaScript</li>
               </ul>
             </div>
           </div>
+          <div class="dash" aria-hidden="true"></div>
+          <div class="dash-cells grid lg:grid-cols-3">
+            <div class="reveal">
+              <h3 class="flex items-center gap-2.5 text-lg">
+                <svg class="icon text-teal" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+                Databases
+              </h3>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li class="skill-tag">SQL Server</li>
+                <li class="skill-tag">MySQL</li>
+              </ul>
+            </div>
+            <div class="reveal">
+              <h3 class="flex items-center gap-2.5 text-lg">
+                <svg class="icon text-teal" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg>
+                Frontend
+              </h3>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li class="skill-tag">Angular</li>
+                <li class="skill-tag">jQuery</li>
+                <li class="skill-tag">HTML</li>
+                <li class="skill-tag">CSS</li>
+                <li class="skill-tag">Bootstrap</li>
+                <li class="skill-tag">Tailwind CSS</li>
+              </ul>
+            </div>
+            <div class="reveal">
+              <h3 class="flex items-center gap-2.5 text-lg">
+                <svg class="icon text-teal" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+                Tools
+              </h3>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li class="skill-tag">Git</li>
+                <li class="skill-tag">GitHub</li>
+                <li class="skill-tag">GitLab</li>
+                <li class="skill-tag">Visual Studio</li>
+                <li class="skill-tag">VS Code</li>
+                <li class="skill-tag">Postman</li>
+              </ul>
+            </div>
+          </div>
+          <div class="dash hidden lg:block" aria-hidden="true"></div>
         </div>
+      </section>
+
+      <!-- Projects and Contact share one gradient panel -->
+      <div class="m-2 rounded-4xl bg-linear-to-b from-mint/30 via-lemon/50 to-lemon sm:m-4">
+        <!-- Projects -->
+        <section id="projects" class="mx-auto grid max-w-6xl gap-8 px-5 py-20 sm:px-8 md:grid-cols-2 md:gap-12 lg:py-28">
+          <div class="reveal">
+            <h2 class="text-4xl leading-tight sm:text-5xl">Projects</h2>
+            <p class="mt-4 text-lg text-muted">Personal projects outside of work.</p>
+          </div>
+
+          <article class="reveal rounded-3xl bg-white p-6 shadow-md shadow-ink/5 outline-4 outline-mint sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+              <h3 class="flex items-center gap-3 text-2xl">
+                <svg class="icon text-teal" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+                PayCycle
+              </h3>
+              <span class="whitespace-nowrap rounded-full bg-lemon px-3 py-1 text-xs font-medium">Coming soon</span>
+            </div>
+            <p class="mt-4 leading-relaxed text-muted">
+              A payroll-based bill and debt tracker to manage payments aligned
+              with salary cycles.
+            </p>
+            <ul aria-label="Tech stack" class="mt-6 flex flex-wrap gap-2">
+              <li class="skill-tag">ASP.NET Web API</li>
+              <li class="skill-tag">Angular</li>
+              <li class="skill-tag">Tailwind CSS</li>
+            </ul>
+          </article>
+        </section>
+
+        <div class="dash mx-auto max-w-6xl" aria-hidden="true"></div>
+
+        <!-- Contact -->
+        <section id="contact" class="mx-auto grid max-w-6xl gap-8 px-5 py-20 sm:px-8 md:grid-cols-2 md:gap-12 lg:py-28">
+          <div class="reveal">
+            <h2 class="text-4xl leading-tight sm:text-5xl">Let's work together</h2>
+            <a href="mailto:kasslim749@gmail.com" class="btn btn-primary mt-7">Send me an email</a>
+          </div>
+          <ul class="reveal border-t border-ink/20">
+              <li class="border-b border-ink/20">
+                <a href="mailto:kasslim749@gmail.com" class="group flex items-center justify-between gap-4 py-5 transition-colors hover:text-muted">
+                  <span>
+                    <span class="block text-sm text-muted">Email</span>
+                    <span class="block font-medium wrap-anywhere">kasslim749@gmail.com</span>
+                  </span>
+                  <svg class="icon transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </li>
+              <li class="border-b border-ink/20">
+                <a href="https://www.linkedin.com/in/kassandra-lim/" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-4 py-5 transition-colors hover:text-muted">
+                  <span>
+                    <span class="block text-sm text-muted">LinkedIn</span>
+                    <span class="block font-medium wrap-anywhere">kassandra-lim</span>
+                  </span>
+                  <svg class="icon transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </li>
+              <li class="border-b border-ink/20">
+                <a href="https://github.com/keishiiteru" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-4 py-5 transition-colors hover:text-muted">
+                  <span>
+                    <span class="block text-sm text-muted">GitHub</span>
+                    <span class="block font-medium wrap-anywhere">keishiiteru</span>
+                  </span>
+                  <svg class="icon transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </li>
+          </ul>
+        </section>
       </div>
-    </section>
-    <!-- Skills -->
-    <section id="skills" class="border-t border-ink/10 py-24">
-      <div class="max-w-5xl mx-auto px-6">
-        <div class="grid md:grid-cols-3 gap-12 items-start">
-          <div>
-            <h2 class="text-ink/70 text-xs tracking-widest uppercase font-medium">03 — Skills</h2>
-          </div>
-          
-          <div class="md:col-span-2 reveal space-y-8">
-            <!-- Backend -->
-            <div>
-              <div class="flex items-center gap-2 mb-3">
-                <span class="text-lg" aria-hidden="true">⚙️</span>
-                <h3 class="text-ink/70 text-xs tracking-widest uppercase font-medium">Backend</h3>
-              </div>
-              <div class="flex flex-wrap gap-3">
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">ASP.NET Web API</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Laravel</span>
-                </div>
-              </div>
-            </div>
+    </main>
 
-            <!-- Programming Languages -->
-            <div>
-              <div class="flex items-center gap-2 mb-3">
-                <span class="text-lg" aria-hidden="true">&lt;&gt;</span>
-                <h3 class="text-ink/70 text-xs tracking-widest uppercase font-medium">Programming Languages</h3>
-              </div>
-              <div class="flex flex-wrap gap-3">
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">C#</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">PHP</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">JavaScript</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Databases -->
-            <div>
-              <div class="flex items-center gap-2 mb-3">
-                <span class="text-lg" aria-hidden="true">🗄️</span>
-                <h3 class="text-ink/70 text-xs tracking-widest uppercase font-medium">Databases</h3>
-              </div>
-              <div class="flex flex-wrap gap-3">
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">SQL Server</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">MySQL</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Frontend -->
-            <div>
-              <div class="flex items-center gap-2 mb-3">
-                <span class="text-lg" aria-hidden="true">🎨</span>
-                <h3 class="text-ink/70 text-xs tracking-widest uppercase font-medium">Frontend</h3>
-              </div>
-              <div class="flex flex-wrap gap-3">
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Angular</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">jQuery</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">HTML</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">CSS</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Bootstrap</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Tailwind CSS</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Tools -->
-            <div>
-              <div class="flex items-center gap-2 mb-3">
-                <span class="text-lg" aria-hidden="true">🛠️</span>
-                <h3 class="text-ink/70 text-xs tracking-widest uppercase font-medium">Tools</h3>
-              </div>
-              <div class="flex flex-wrap gap-3">
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Git</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">GitHub</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">GitLab</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Visual Studio</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">VS Code</span>
-                </div>
-                <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Postman</span>
-                </div>
-              </div>
-            </div>
-            
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- Projects -->
-    <section id="projects" class="border-t border-ink/10 py-24 bg-ink/5">
-      <div class="max-w-5xl mx-auto px-6">
-        <div class="grid md:grid-cols-3 gap-12 items-start">
-          <div>
-            <h2 class="text-ink/70 text-xs tracking-widest uppercase font-medium">04 — Projects</h2>
-          </div>
-          <div class="md:col-span-2 grid sm:grid-cols-2 gap-6">
-
-            <div class="bg-white border border-black/10 p-8 hover:border-black hover:-translate-y-1 transition-all duration-300 reveal reveal-delay-1">
-              <div class="flex items-start justify-between mb-6">
-                <div class="w-8 h-8 rounded-full bg-black/5 flex items-center justify-center">
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#0a0a0a" stroke-width="1.5">
-                    <circle cx="8" cy="8" r="5.5"/>
-                    <path d="M8 5v3l2 1.5"/>
-                  </svg>
-                </div>
-                <span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-medium bg-blue-50 text-blue-700 border border-blue-200">
-                  Coming soon
-                </span>
-              </div>
-              
-              <h3 class="font-serif text-2xl mb-3">PayCycle</h3>
-              <p class="text-muted text-sm font-light leading-relaxed mb-6">A payroll-based bill and debt tracker to manage payments aligned with salary cycles.</p>
-              
-              <div class="border-t border-black/5 pt-4">
-                <p class="text-ink/70 text-xs tracking-widest uppercase font-medium mb-3">Tech Stack</p>
-                <div class="flex flex-wrap gap-2">
-                  <span class="inline-flex items-center px-2.5 py-1.5 rounded-md text-xs font-medium bg-ink/5 text-ink border border-ink/10">ASP.NET Web API</span>
-                  <span class="inline-flex items-center px-2.5 py-1.5 rounded-md text-xs font-medium bg-ink/5 text-ink border border-ink/10">Angular</span>
-                  <span class="inline-flex items-center px-2.5 py-1.5 rounded-md text-xs font-medium bg-ink/5 text-ink border border-ink/10">Tailwind CSS</span>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- Contact -->
-    <section id="contact" class="border-t border-ink/10 py-24">
-      <div class="max-w-5xl mx-auto px-6">
-        <div class="grid md:grid-cols-3 gap-12 items-start">
-          <div>
-            <span class="text-ink/70 text-xs tracking-widest uppercase font-medium">05 — Contact</span>
-          </div>
-          <div class="md:col-span-2 reveal">
-            <h2 class="font-serif text-5xl mb-8 leading-tight">Let's work<br/><em>together</em></h2>
-            <div class="flex flex-col gap-4">
-              <a href="mailto:kasslim749@gmail.com" class="group inline-flex items-center gap-3 text-lg hover:text-zinc-500 transition-colors duration-200 w-fit">
-                <span>kasslim749@gmail.com</span>
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" class="group-hover:translate-x-1 transition-transform duration-200">
-                  <path d="M3 8h10M9 4l4 4-4 4"/>
-                </svg>
-              </a>
-              <a href="https://www.linkedin.com/in/kassandra-lim/" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-3 text-lg hover:text-zinc-500 transition-colors duration-200 w-fit">
-                <span>LinkedIn</span>
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" class="group-hover:translate-x-1 transition-transform duration-200">
-                  <path d="M3 8h10M9 4l4 4-4 4"/>
-                </svg>
-              </a>
-              <a href="https://github.com/keishiiteru" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-3 text-lg hover:text-zinc-500 transition-colors duration-200 w-fit">
-                <span>GitHub</span>
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" class="group-hover:translate-x-1 transition-transform duration-200">
-                  <path d="M3 8h10M9 4l4 4-4 4"/>
-                </svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-      <!-- Footer -->
-    <footer class="border-t border-ink/10 py-8">
-      <div class="max-w-5xl mx-auto px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
-        <span>Kassandra Lim</span>
-        <span>Full-Stack Developer (Backend-Focused) · Dasmariñas, Cavite</span>
-      </div>
+    <!-- Footer -->
+    <footer class="overflow-hidden pt-12 text-center">
+      <p class="font-medium">Kassandra Lim</p>
+      <p class="mt-1 px-6 text-sm text-muted">Full-Stack Developer (Backend-Focused) · Dasmariñas, Cavite</p>
+      <p aria-hidden="true" class="mt-10 -mb-[3vw] select-none bg-linear-to-b from-mint to-cream bg-clip-text font-display text-[19vw] font-semibold leading-none tracking-tighter text-transparent">kassandra</p>
     </footer>
 
     <script>
@@ -590,20 +396,14 @@
           entries.forEach((e) => {
             if (e.isIntersecting) {
               e.target.classList.add("visible");
+              observer.unobserve(e.target);
             }
           });
         },
-        { threshold: 0.12 },
+        { threshold: 0.1 },
       );
 
       document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-
-      // Trigger hero reveals immediately
-      document.querySelectorAll(".reveal").forEach((el, i) => {
-        if (el.getBoundingClientRect().top < window.innerHeight) {
-          setTimeout(() => el.classList.add("visible"), i * 120);
-        }
-      });
     </script>
   </body>
 </html>
