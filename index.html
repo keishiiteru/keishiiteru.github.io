@@ -4,13 +4,45 @@
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Kassandra Lim</title>
+    <title>Kassandra Lim – Full-Stack Developer (Backend-Focused)</title>
+    <meta
+      name="description"
+      content="Kassandra Lim is a backend-focused full-stack developer in Cavite, Philippines, with 5+ years of experience building APIs in ASP.NET and Laravel."
+    />
+    <link rel="canonical" href="https://keishiiteru.github.io/" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+    <!-- Link previews (LinkedIn, Facebook, X) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://keishiiteru.github.io/" />
+    <meta property="og:title" content="Kassandra Lim – Full-Stack Developer (Backend-Focused)" />
+    <meta
+      property="og:description"
+      content="5+ years of experience building APIs in ASP.NET and Laravel."
+    />
+    <meta
+      property="og:image"
+      content="https://keishiiteru.github.io/assets/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Kassandra Lim, Full-Stack Developer (Backend-Focused)"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Lets the CSS hide content for reveal animations only when JS runs -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="src/output.css" />
-    <style></style>
   </head>
 
   <body class="bg-cream text-ink font-sans antialiased">
@@ -22,8 +54,10 @@
         class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between"
       >
         <span class="font-serif text-lg tracking-tight">KL</span>
-        <div class="flex gap-8 text-sm text-muted">
-          <a href="#about" class="nav-link hover:text-ink transition-colors"
+        <div class="flex gap-4 sm:gap-8 text-xs min-[360px]:text-sm text-muted">
+          <a
+            href="#about"
+            class="nav-link hidden sm:inline hover:text-ink transition-colors"
             >About</a
           >
           <a
@@ -49,7 +83,7 @@
       class="relative w-full h-screen flex flex-col items-center justify-center"
     >
       <div
-        class="max-w-3xl hero-content flex flex-col items-center text-center"
+        class="max-w-4xl px-6 hero-content flex flex-col items-center text-center"
       >
         <p
           class="text-ink text-sm font-medium tracking-widest uppercase mb-6 reveal"
@@ -57,29 +91,44 @@
           Hi, My name is
         </p>
         <h1
-          class="font-serif text-6xl md:text-8xl leading-[0.95] tracking-tight mb-8 reveal reveal-delay-1"
+          class="font-serif text-5xl sm:text-6xl md:text-8xl leading-[0.95] tracking-tight mb-8 reveal reveal-delay-1"
         >
           Kassandra <em class="not-italic text-muted">Lim</em><br />
         </h1>
         <p
-          class="text-2xl md:text-4xl text-muted font-light max-w-3xl leading-relaxed reveal reveal-delay-2"
+          class="text-xl sm:text-2xl md:text-4xl text-muted font-light leading-relaxed text-balance reveal reveal-delay-2"
         >
-          Web Developer
+          Full-Stack Developer
+          <span class="block sm:inline">(Backend-Focused)</span>
         </p>
-        <div class="flex items-center gap-6 mt-10 reveal reveal-delay-3">
-          <a
-            href="#contact"
-            class="bg-ink text-white px-6 py-3 text-sm font-medium hover:bg-zinc-700 transition-colors duration-300"
-          >
-            Get in touch
-          </a>
+        <div
+          class="flex flex-col items-center gap-5 mt-10 reveal reveal-delay-3"
+        >
+          <div class="flex flex-wrap justify-center gap-3">
+            <a
+              href="#contact"
+              class="bg-ink text-white border border-ink px-6 py-3 text-sm font-medium hover:bg-zinc-700 transition-colors duration-300"
+            >
+              Get in touch
+            </a>
+            <!-- Résumé button: save the PDF at the path below, then remove this comment wrapper.
+            <a
+              href="assets/Kassandra-Lim-Resume.pdf"
+              download
+              class="border border-ink px-6 py-3 text-sm font-medium hover:bg-ink hover:text-white transition-colors duration-300"
+            >
+              Download résumé
+            </a>
+            -->
+          </div>
           <span class="text-sm text-muted">Dasmariñas, Cavite, PH</span>
         </div>
       </div>
 
       <!-- Scroll indicator -->
       <div
-        class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-muted/50 text-xs"
+        class="absolute bottom-10 left-1/2 -translate-x-1/2 flex [@media(max-height:640px)]:hidden flex-col items-center gap-2 text-muted text-xs"
+        aria-hidden="true"
       >
         <span class="tracking-widest uppercase">Scroll</span>
         <div class="w-px h-10 bg-muted/30 animate-pulse"></div>
@@ -92,7 +141,7 @@
         <div class="grid md:grid-cols-3 gap-12 items-start">
           <div>
             <span
-              class="text-ink/50 text-xs tracking-widest uppercase font-medium"
+              class="text-ink/70 text-xs tracking-widest uppercase font-medium"
               >01 — About</span
             >
           </div>
@@ -101,10 +150,11 @@
               Building systems that <em>scale and perform</em>
             </h2>
             <p class="text-muted leading-relaxed text-lg font-light">
-              Web developer with 5+ years of experience optimizing performance
-              and building robust backend solutions. I specialize in creating
-              scalable APIs and efficient systems, driven by a passion for clean
-              code and delivering impactful solutions.
+              I'm a backend-focused full-stack developer with 5+ years of
+              experience building APIs in ASP.NET and Laravel. My work has reduced data
+              inconsistencies by 90%, cut approval delays by 50%, and automated
+              away 80% of manual order handling. I also lead and mentor
+              developers, on teams of up to 10.
             </p>
           </div>
         </div>
@@ -120,10 +170,11 @@
         <div class="grid md:grid-cols-3 gap-12 items-start">
           <!-- Section Number -->
           <div>
-            <span
-              class="text-white/40 text-xs tracking-widest uppercase font-medium"
-              >02 — Experience</span
+            <h2
+              class="text-white/70 text-xs tracking-widest uppercase font-medium"
             >
+              02 — Experience
+            </h2>
           </div>
 
           <!-- Experience Items -->
@@ -149,54 +200,48 @@
               <ul class="space-y-4">
                 <!-- Achievement 1 -->
                 <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0">—</span>
+                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
                   <div>
                     <h4 class="text-cream/90 text-sm font-semibold mb-1">
-                      Product Launch & Backend Architecture
+                      Payroll Benefit Distribution
                     </h4>
                     <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Spearheaded backend improvements in ASP.NET Web API for
-                      job posting and application workflows. Collaborated
-                      closely with the UI team and mentored backend developers
-                      to deliver the product's first successful client
-                      deployment. Focused on building scalable, maintainable
-                      APIs that could handle real-world production demands.
+                      Developed a client-requested service charge module for the
+                      payroll system that shares out employee benefits. Each
+                      distribution run is processed for a selected payroll
+                      cut-off, which makes paying out benefits much simpler.
                     </p>
                   </div>
                 </li>
 
                 <!-- Achievement 2 -->
                 <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0">—</span>
+                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
                   <div>
                     <h4 class="text-cream/90 text-sm font-semibold mb-1">
                       Performance Optimization
                     </h4>
                     <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Developed a reusable C# function in ASP.NET Web API to
-                      retrieve employee details with flexible return options
-                      (with/without pagination). This eliminated redundant
-                      queries across multiple modules and improved overall
-                      system performance by
-                      <span class="text-cream/80 font-medium">30-40%</span>,
-                      reducing database load and API response times.
+                      Created a shared C# function in ASP.NET Web API for
+                      looking up employee details, with or without pagination.
+                      Reusing it across modules simplified queries and improved
+                      performance by <span class="text-cream/80 font-medium">30–40%</span>.
                     </p>
                   </div>
                 </li>
 
                 <!-- Achievement 3 -->
                 <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0">—</span>
+                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
                   <div>
                     <h4 class="text-cream/90 text-sm font-semibold mb-1">
-                      Team Leadership & Code Quality
+                      Team Leadership &amp; Code Quality
                     </h4>
                     <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Mentored backend developers on best practices and enforced
-                      coding standards across the team. This proactive approach
-                      reduced recurring defects during feature releases and
-                      improved code maintainability, setting a foundation for
-                      long-term product stability.
+                      Led a team of 10, and now a team of 4 following a
+                      reorganization. Mentoring developers and upholding code
+                      standards has raised code quality and led to fewer repeat
+                      defects in feature releases.
                     </p>
                   </div>
                 </li>
@@ -226,56 +271,45 @@
               <ul class="space-y-4">
                 <!-- Achievement 1 -->
                 <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0">—</span>
+                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
                   <div>
                     <h4 class="text-cream/90 text-sm font-semibold mb-1">
                       Access Management System
                     </h4>
                     <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Designed and built a centralized access management API in
-                      ASP.NET Web API that replaced manual SQL updates and
-                      spreadsheet-based processes. The solution eliminated human
-                      error in access provisioning, reduced data inconsistencies
-                      by <span class="text-cream/80 font-medium">90%</span>, and
-                      provided a single source of truth for user permissions
-                      across the platform.
+                      Designed a central access management API in ASP.NET Web
+                      API to take the place of manual SQL updates, cutting data
+                      inconsistencies and human error by <span class="text-cream/80 font-medium">90%</span>.
                     </p>
                   </div>
                 </li>
 
                 <!-- Achievement 2 -->
                 <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0">—</span>
+                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
                   <div>
                     <h4 class="text-cream/90 text-sm font-semibold mb-1">
                       Employee Product Enhancement
                     </h4>
                     <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Enhanced the Employee Product by optimizing existing
-                      backend functions and building new APIs for employee
-                      profiles and records. Focused on improving usability and
-                      reducing query complexity, making it easier for teams to
-                      manage employee data.
+                      Refined the ASP.NET Web API functions behind employee
+                      profiles and records, and introduced new APIs that make
+                      the product easier to use.
                     </p>
                   </div>
                 </li>
 
                 <!-- Achievement 3 -->
                 <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0">—</span>
+                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
                   <div>
                     <h4 class="text-cream/90 text-sm font-semibold mb-1">
                       Workflow Automation
                     </h4>
                     <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Implemented a multi-approver process for filings in
-                      ASP.NET Web API, replacing sequential approval
-                      bottlenecks. This architectural change decreased approval
-                      delays by
-                      <span class="text-cream/80 font-medium">50%</span> and
-                      provided better visibility and tracking for requests
-                      across teams, significantly improving operational
-                      efficiency.
+                      Added multi-approver support for filings to the Workflow
+                      Product in ASP.NET Web API. Approval delays dropped by
+                      <span class="text-cream/80 font-medium">50%</span>, and teams can track requests more easily.
                     </p>
                   </div>
                 </li>
@@ -303,53 +337,44 @@
               <ul class="space-y-4">
                 <!-- Achievement 1 -->
                 <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0">—</span>
+                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
                   <div>
                     <h4 class="text-cream/90 text-sm font-semibold mb-1">
                       Third-Party API Integration
                     </h4>
                     <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Integrated the Lazada API with Laravel to automate order
-                      processing workflows. Previously, orders were processed
-                      manually, creating bottlenecks and errors. The automated
-                      solution reduced manual handling by
-                      <span class="text-cream/80 font-medium">80%</span>,
-                      allowed teams to focus on higher-value work, and
-                      significantly improved order accuracy and fulfillment
-                      speed.
+                      Connected Lazada's API to a Laravel system so orders are
+                      processed automatically, cutting manual handling by <span class="text-cream/80 font-medium">80%</span>
+                      and making daily operations more efficient.
                     </p>
                   </div>
                 </li>
 
                 <!-- Achievement 2 -->
                 <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0">—</span>
+                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
                   <div>
                     <h4 class="text-cream/90 text-sm font-semibold mb-1">
                       Portal Modernization
                     </h4>
                     <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Rebuilt the company portal using Laravel, Bootstrap, and
-                      jQuery, transforming it from a legacy system into a
-                      modern, responsive interface. The redesign improved user
-                      experience for employees and provided a stable foundation
-                      for future feature additions.
+                      Redeveloped the company portal in Laravel, Bootstrap, and
+                      jQuery, giving employees a modern interface that is easier
+                      to use.
                     </p>
                   </div>
                 </li>
 
                 <!-- Achievement 3 -->
                 <li class="flex gap-4">
-                  <span class="text-cream/40 mt-1 shrink-0">—</span>
+                  <span class="text-cream/40 mt-1 shrink-0" aria-hidden="true">—</span>
                   <div>
                     <h4 class="text-cream/90 text-sm font-semibold mb-1">
                       Backend Reliability
                     </h4>
                     <p class="text-cream/60 text-sm font-light leading-relaxed">
-                      Improved Laravel backend stability through systematic
-                      debugging, performance optimization, and proactive
-                      production issue resolution. Reduced downtime and improved
-                      overall system reliability for daily operations.
+                      Made the Laravel backend more stable by debugging issues,
+                      optimizing code, and resolving problems in production.
                     </p>
                   </div>
                 </li>
@@ -364,22 +389,22 @@
       <div class="max-w-5xl mx-auto px-6">
         <div class="grid md:grid-cols-3 gap-12 items-start">
           <div>
-            <span class="text-ink/50 text-xs tracking-widest uppercase font-medium">03 — Skills</span>
+            <h2 class="text-ink/70 text-xs tracking-widest uppercase font-medium">03 — Skills</h2>
           </div>
           
           <div class="md:col-span-2 reveal space-y-8">
             <!-- Backend -->
             <div>
               <div class="flex items-center gap-2 mb-3">
-                <span class="text-lg">⚙️</span>
+                <span class="text-lg" aria-hidden="true">⚙️</span>
                 <h3 class="text-ink/70 text-xs tracking-widest uppercase font-medium">Backend</h3>
               </div>
               <div class="flex flex-wrap gap-3">
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">ASP.NET Web API</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">ASP.NET Web API</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">Laravel</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Laravel</span>
                 </div>
               </div>
             </div>
@@ -387,18 +412,18 @@
             <!-- Programming Languages -->
             <div>
               <div class="flex items-center gap-2 mb-3">
-                <span class="text-lg">{'<>'}</span>
+                <span class="text-lg" aria-hidden="true">&lt;&gt;</span>
                 <h3 class="text-ink/70 text-xs tracking-widest uppercase font-medium">Programming Languages</h3>
               </div>
               <div class="flex flex-wrap gap-3">
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">C#</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">C#</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">PHP</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">PHP</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">JavaScript</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">JavaScript</span>
                 </div>
               </div>
             </div>
@@ -406,15 +431,15 @@
             <!-- Databases -->
             <div>
               <div class="flex items-center gap-2 mb-3">
-                <span class="text-lg">🗄️</span>
+                <span class="text-lg" aria-hidden="true">🗄️</span>
                 <h3 class="text-ink/70 text-xs tracking-widest uppercase font-medium">Databases</h3>
               </div>
               <div class="flex flex-wrap gap-3">
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">SQL Server</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">SQL Server</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">MySQL</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">MySQL</span>
                 </div>
               </div>
             </div>
@@ -422,27 +447,30 @@
             <!-- Frontend -->
             <div>
               <div class="flex items-center gap-2 mb-3">
-                <span class="text-lg">🎨</span>
+                <span class="text-lg" aria-hidden="true">🎨</span>
                 <h3 class="text-ink/70 text-xs tracking-widest uppercase font-medium">Frontend</h3>
               </div>
               <div class="flex flex-wrap gap-3">
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">Vue.js</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Vue.js</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">HTML</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Angular (learning)</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">CSS</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">HTML</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">jQuery</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">CSS</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">Bootstrap</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">jQuery</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">Tailwind CSS</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Bootstrap</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Tailwind CSS</span>
                 </div>
               </div>
             </div>
@@ -450,27 +478,27 @@
             <!-- Tools -->
             <div>
               <div class="flex items-center gap-2 mb-3">
-                <span class="text-lg">🛠️</span>
+                <span class="text-lg" aria-hidden="true">🛠️</span>
                 <h3 class="text-ink/70 text-xs tracking-widest uppercase font-medium">Tools</h3>
               </div>
               <div class="flex flex-wrap gap-3">
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">Git</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Git</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">GitHub</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">GitHub</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">GitLab</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">GitLab</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">Visual Studio</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Visual Studio</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">VS Code</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">VS Code</span>
                 </div>
                 <div class="flex flex-col gap-1">
-                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40 hover:bg-ink/5">Postman</span>
+                  <span class="skill-tag border border-ink/20 px-4 py-2 text-sm font-medium cursor-default transition-all duration-200 hover:border-ink/40">Postman</span>
                 </div>
               </div>
             </div>
@@ -484,7 +512,7 @@
       <div class="max-w-5xl mx-auto px-6">
         <div class="grid md:grid-cols-3 gap-12 items-start">
           <div>
-            <span class="text-ink/50 text-xs tracking-widest uppercase font-medium">04 — Projects</span>
+            <h2 class="text-ink/70 text-xs tracking-widest uppercase font-medium">04 — Projects</h2>
           </div>
           <div class="md:col-span-2 grid sm:grid-cols-2 gap-6">
 
@@ -505,7 +533,7 @@
               <p class="text-muted text-sm font-light leading-relaxed mb-6">A payroll-based bill and debt tracker to manage payments aligned with salary cycles.</p>
               
               <div class="border-t border-black/5 pt-4">
-                <p class="text-ink/40 text-xs tracking-widest uppercase font-medium mb-3">Tech Stack</p>
+                <p class="text-ink/70 text-xs tracking-widest uppercase font-medium mb-3">Tech Stack</p>
                 <div class="flex flex-wrap gap-2">
                   <span class="inline-flex items-center px-2.5 py-1.5 rounded-md text-xs font-medium bg-ink/5 text-ink border border-ink/10">ASP.NET Web API</span>
                   <span class="inline-flex items-center px-2.5 py-1.5 rounded-md text-xs font-medium bg-ink/5 text-ink border border-ink/10">Angular</span>
@@ -523,7 +551,7 @@
       <div class="max-w-5xl mx-auto px-6">
         <div class="grid md:grid-cols-3 gap-12 items-start">
           <div>
-            <span class="text-ink/50 text-xs tracking-widest uppercase font-medium">05 — Contact</span>
+            <span class="text-ink/70 text-xs tracking-widest uppercase font-medium">05 — Contact</span>
           </div>
           <div class="md:col-span-2 reveal">
             <h2 class="font-serif text-5xl mb-8 leading-tight">Let's work<br/><em>together</em></h2>
@@ -553,31 +581,32 @@
     </section>
       <!-- Footer -->
     <footer class="border-t border-ink/10 py-8">
-      <div class="max-w-5xl mx-auto px-6 flex items-center justify-between text-xs text-muted">
+      <div class="max-w-5xl mx-auto px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
         <span>Kassandra Lim</span>
-        <span>Web Developer · Dasmariñas, Cavite</span>
+        <span>Full-Stack Developer (Backend-Focused) · Dasmariñas, Cavite</span>
       </div>
     </footer>
+
+    <script>
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("visible");
+            }
+          });
+        },
+        { threshold: 0.12 },
+      );
+
+      document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+      // Trigger hero reveals immediately
+      document.querySelectorAll(".reveal").forEach((el, i) => {
+        if (el.getBoundingClientRect().top < window.innerHeight) {
+          setTimeout(() => el.classList.add("visible"), i * 120);
+        }
+      });
+    </script>
   </body>
-  <script>
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add("visible");
-          }
-        });
-      },
-      { threshold: 0.12 },
-    );
-
-    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-
-    // Trigger hero reveals immediately
-    document.querySelectorAll(".reveal").forEach((el, i) => {
-      if (el.getBoundingClientRect().top < window.innerHeight) {
-        setTimeout(() => el.classList.add("visible"), i * 120);
-      }
-    });
-  </script>
 </html>

@@ -1,0 +1,26 @@
+{
+  "name": "keishiiteru.github.io",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+     "build": "tailwindcss -i ./src/input.css -o ./src/output.css --minify",
+     "watch": "tailwindcss -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/keishiiteru/keishiiteru.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/keishiiteru/keishiiteru.github.io/issues"
+  },
+  "homepage": "https://github.com/keishiiteru/keishiiteru.github.io#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "tailwindcss": "^4.2.2"
+  }
+}

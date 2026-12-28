@@ -28,13 +28,14 @@
 }
 
 @layer components {
-  .reveal {
+  /* Hidden only when JS is available to reveal it (see the script in <head>) */
+  .js .reveal {
     opacity: 0;
     transform: translateY(24px);
-    transition: opacity 0.65s ease, transform 0.65s ease;
+    transition: opacity 0.65s ease, transform 0.65s ease, border-color 0.2s;
   }
 
-  .reveal.visible {
+  .js .reveal.visible {
     opacity: 1;
     transform: translateY(0);
   }
@@ -55,12 +56,11 @@
 
   .job-item {
     border-left: 2px solid transparent;
-    transition: border-color 0.2s;
     padding-left: 1.25rem;
   }
 
   .job-item:hover {
-    border-left-color: #0a0a0a;
+    border-left-color: var(--color-cream);
   }
 
   .nav-link {
@@ -80,5 +80,19 @@
 
   .nav-link:hover::after {
     width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .js .reveal {
+    opacity: 1;
+    transform: none;
   }
 }
