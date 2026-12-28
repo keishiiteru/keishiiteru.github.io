@@ -20,6 +20,11 @@
     scroll-behavior: smooth;
   }
 
+  /* Stops sideways entrances from widening the page */
+  main {
+    overflow-x: clip;
+  }
+
   h1,
   h2,
   h3 {
@@ -40,31 +45,106 @@
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    padding: 0.625rem 1.125rem;
+    padding: 0.75rem 1.5rem;
     border: 1px solid transparent;
-    border-radius: 0.5rem;
+    border-radius: 999px;
     font-size: 0.875rem;
-    font-weight: 500;
-    box-shadow: 0 1px 2px rgb(18 52 88 / 0.12);
-    transition: background-color 0.2s, border-color 0.2s;
+    font-weight: 600;
+    transition: background-color 0.2s, border-color 0.2s, translate 0.2s;
   }
 
-  .btn-primary {
-    background: var(--color-ink);
-    color: #fff;
+  .btn:hover {
+    translate: 0 -2px;
   }
 
-  .btn-primary:hover {
-    background: var(--color-muted);
-  }
-
-  .btn-outline {
+  .btn-light {
     background: #fff;
-    border-color: color-mix(in srgb, var(--color-ink) 15%, transparent);
+    color: var(--color-ink);
+    box-shadow: 0 8px 20px rgb(6 24 44 / 0.25);
   }
 
-  .btn-outline:hover {
-    border-color: var(--color-ink);
+  .btn-light:hover {
+    background: var(--color-lemon);
+  }
+
+  .btn-ghost {
+    border-color: rgb(255 255 255 / 0.45);
+  }
+
+  .btn-ghost:hover {
+    background: rgb(255 255 255 / 0.12);
+    border-color: #fff;
+  }
+
+  /* Full-width colour bands. Text sits on the navy side so it stays readable. */
+  .sky {
+    background: linear-gradient(170deg, var(--color-ink) 45%, var(--color-muted) 68%, var(--color-teal) 85%, var(--color-mint));
+  }
+
+  .sky-even {
+    background: linear-gradient(100deg, var(--color-ink), var(--color-muted) 60%, var(--color-teal));
+  }
+
+  @media (min-width: 64rem) {
+    .sky:not(.sky-even) {
+      background: linear-gradient(100deg, var(--color-ink) 35%, var(--color-muted) 58%, var(--color-teal) 78%, var(--color-mint));
+    }
+  }
+
+  .sky :focus-visible {
+    outline-color: var(--color-lemon);
+  }
+
+  .wave {
+    display: block;
+    width: 100%;
+    height: clamp(3.5rem, 10vw, 9rem);
+    margin-bottom: -1px;
+    overflow: visible;
+    fill: var(--color-cream);
+  }
+
+  .wave-top {
+    margin: -1px 0 0;
+    transform: scaleY(-1);
+  }
+
+  /* Section titles with a gradient underline */
+  .title::after {
+    content: "";
+    display: block;
+    width: 7rem;
+    height: 4px;
+    margin-top: 1rem;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--color-teal), var(--color-mint));
+  }
+
+  .title.text-center::after,
+  .text-center .title::after {
+    margin-inline: auto;
+  }
+
+  .title-dark::after {
+    background: linear-gradient(90deg, var(--color-mint), var(--color-lemon));
+  }
+
+  .float {
+    animation: float 5s ease-in-out infinite alternate;
+  }
+
+  .float-late {
+    animation-delay: -2.5s;
+  }
+
+  @keyframes float {
+    from {
+      transform: translateY(-9px);
+    }
+
+    to {
+      transform: translateY(9px);
+    }
   }
 
   .icon {
@@ -94,15 +174,6 @@
     height: 1px;
     background: repeating-linear-gradient(90deg, var(--dash) 0 5px, transparent 5px 10px);
     mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent);
-  }
-
-  @media (min-width: 64rem) {
-    .dash.dash-turn {
-      width: 1px;
-      height: 100%;
-      background: repeating-linear-gradient(var(--dash) 0 5px, transparent 5px 10px);
-      mask-image: linear-gradient(transparent, #000 15%, #000 85%, transparent);
-    }
   }
 
   /* Grid cells separated by dashed rules: stacked on small screens, side by side on large */
@@ -135,20 +206,80 @@
     }
   }
 
-  /* Hidden only when JS is available to reveal it (see the script in <head>) */
-  .js .reveal {
+  /*
+   * Scroll animations. Set data-anim on an element to choose its movement.
+   * Hidden only when JS is available to reveal it (see the script in <head>).
+   */
+  .js [data-anim] {
+    --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
     opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.65s ease, transform 0.65s ease;
+    transition: opacity 0.6s ease var(--delay, 0ms), transform 0.8s var(--ease) var(--delay, 0ms);
   }
 
-  .js .reveal.visible {
+  .js [data-anim="up"] {
+    transform: translateY(28px);
+  }
+
+  .js [data-anim="left"] {
+    transform: translateX(-36px);
+  }
+
+  .js [data-anim="right"] {
+    transform: translateX(36px);
+  }
+
+  .js [data-anim="pop"] {
+    transform: scale(0.7);
+    transition-timing-function: ease, cubic-bezier(0.3, 1.6, 0.6, 1);
+    transition-duration: 0.3s, 0.45s;
+  }
+
+  .js [data-anim="zoom"] {
+    transform: translateY(40px) scale(0.92);
+  }
+
+  .js [data-anim="draw"] {
+    transform: scaleX(0.2);
+    transition-duration: 0.6s, 1.2s;
+  }
+
+  .js [data-anim="wave"] {
+    transform: translateY(45%);
+    transition-duration: 1s, 1.4s;
+  }
+
+  .js [data-anim].visible {
     opacity: 1;
+    transform: none;
+  }
+
+  /* Headings slide up from behind their own baseline */
+  .js [data-anim="rise"] {
+    opacity: 1;
+    overflow: clip;
+  }
+
+  .js [data-anim="rise"] > span {
+    display: block;
+    transform: translateY(105%);
+    transition: transform 0.9s var(--ease) var(--delay, 0ms);
+  }
+
+  .js [data-anim="rise"].visible > span {
+    transform: none;
+  }
+
+  .js .title::after {
+    transform: scaleX(0);
+    transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--delay, 0ms) + 250ms);
+  }
+
+  .js .title.visible::after {
     transform: none;
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media print, (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
@@ -160,8 +291,10 @@
     transition: none !important;
   }
 
-  .js .reveal {
-    opacity: 1;
-    transform: none;
+  .js [data-anim],
+  .js [data-anim="rise"] > span,
+  .js .title::after {
+    opacity: 1 !important;
+    transform: none !important;
   }
 }

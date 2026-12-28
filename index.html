@@ -49,7 +49,7 @@
     <!-- Nav -->
     <nav
       aria-label="Main"
-      class="fixed inset-x-3 top-4 z-50 mx-auto flex max-w-2xl items-center justify-between gap-4 rounded-full border border-ink/10 bg-white/80 px-4 py-3 shadow-sm backdrop-blur-md sm:top-6 sm:px-6"
+      class="fixed inset-x-3 top-4 z-50 mx-auto flex max-w-2xl items-center justify-between gap-4 rounded-full border border-ink/10 bg-white/95 px-4 py-3 shadow-md shadow-ink/10 backdrop-blur-md sm:top-6 sm:px-6"
     >
       <a href="#top" aria-label="Back to top" class="font-display text-lg font-bold leading-none tracking-tight">KL</a>
       <div class="flex gap-3 text-xs font-medium min-[360px]:gap-4 min-[360px]:text-sm sm:gap-7">
@@ -62,75 +62,85 @@
     </nav>
 
     <main id="top">
-      <!-- Hero and About share one gradient panel -->
-      <div class="m-2 rounded-4xl bg-linear-to-b from-lemon via-lemon/40 to-mint/30 sm:m-4">
-        <!-- Hero -->
-        <section class="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-20 pt-32 sm:px-8 lg:grid-cols-[1.35fr_1px_1fr] lg:gap-14 lg:pb-28 lg:pt-48">
-          <div class="reveal">
-            <p class="font-medium text-muted">Hi, my name is</p>
-            <h1 class="mt-3 text-5xl leading-none sm:text-6xl lg:text-7xl">Kassandra Lim</h1>
-            <p class="mt-5 text-xl leading-snug text-muted sm:text-2xl">
+      <!-- Hero -->
+      <section class="sky relative text-cream">
+        <div class="mx-auto grid max-w-6xl items-center gap-10 px-7 pt-32 sm:px-12 lg:grid-cols-[1.05fr_1fr] lg:gap-8 lg:pt-36 xl:px-8">
+          <div>
+            <p data-anim="up" class="font-medium text-lemon">Hi, my name is</p>
+            <h1 data-anim="rise" class="mt-3 text-5xl leading-none sm:text-6xl lg:text-7xl"><span>Kassandra Lim</span></h1>
+            <p data-anim="up" class="mt-5 text-xl leading-snug sm:text-2xl">
               Full-Stack Developer
               <span class="whitespace-nowrap">(Backend-Focused)</span>
             </p>
-            <div class="mt-8 flex flex-wrap gap-3">
-              <a href="#contact" class="btn btn-primary">Get in touch</a>
+            <div data-anim="up" class="mt-8 flex flex-wrap gap-3">
+              <a href="#contact" class="btn btn-light">Get in touch</a>
               <!-- Résumé button: save the PDF at the path below, then remove this comment wrapper.
                 <a
                   href="assets/Kassandra-Lim-Resume.pdf"
                   download
-                  class="btn btn-outline"
+                  class="btn btn-ghost"
                 >
                   Download résumé
                 </a>
                 -->
-              <a href="https://github.com/keishiiteru" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <a href="https://github.com/keishiiteru" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
                 View GitHub
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
               </a>
             </div>
-            <p class="mt-6 text-sm text-muted">Dasmariñas, Cavite, PH</p>
+            <p data-anim="up" class="mt-6 text-sm text-cream/85">Dasmariñas, Cavite, PH</p>
           </div>
 
-          <div class="dash dash-turn" aria-hidden="true"></div>
+          <div data-anim="zoom">
+            <svg class="mx-auto w-full max-w-sm lg:max-w-none" viewBox="-290 -190 580 530" aria-hidden="true">
+              <ellipse cx="0" cy="165" rx="285" ry="165" fill="#fff" fill-opacity=".12"/>
+              <path fill="#a9d3b9" d="M-277.1 176.0L0.0 336.0L0.0 320.0L-277.1 160.0Z"/><path fill="#8cc2a6" d="M277.1 176.0L0.0 336.0L0.0 320.0L277.1 160.0Z"/><path fill="#dcefdc" d="M0.0 0.0L277.1 160.0L0.0 320.0L-277.1 160.0Z"/><path fill="none" stroke="#4e8d9c" stroke-width="3" stroke-dasharray="7 7" d="M-121.2 160.0L-52.0 120.0L90.9 202.5L56.3 222.5M0.0 150.0L77.9 105.0"/><path fill="#7fa9b3" d="M32.9 91.0L102.2 131.0L102.2 125.0L32.9 85.0Z"/><path fill="#6797a3" d="M140.3 109.0L102.2 131.0L102.2 125.0L140.3 103.0Z"/><path fill="#c9dfe0" d="M71.0 63.0L140.3 103.0L102.2 125.0L32.9 85.0Z"/><path fill="#7fa9b3" d="M74.5 91.0L91.8 101.0L91.8 77.0L74.5 67.0Z"/><path fill="#6797a3" d="M102.2 95.0L91.8 101.0L91.8 77.0L102.2 71.0Z"/><path fill="#c9dfe0" d="M84.9 61.0L102.2 71.0L91.8 77.0L74.5 67.0Z"/><path fill="#fbfdf1" d="M-16.5 16.5L178.4 129.0L178.4 -21.0L-16.5 -133.5Z"/><path fill="#a7c6cc" d="M190.5 122.0L178.4 129.0L178.4 -21.0L190.5 -28.0Z"/><path fill="#d6e6e6" d="M-4.3 -140.5L190.5 -28.0L178.4 -21.0L-16.5 -133.5Z"/><path fill="#123458" d="M-8.8 11.1L170.4 114.6L170.4 -16.4L-8.8 -119.9Z"/><path fill="#85c79a" d="M3.1 -93.8L36.0 -74.8L36.0 -81.8L3.1 -100.8Z"/><path fill="#8fb8c2" d="M41.2 -71.8L98.4 -38.8L98.4 -45.8L41.2 -78.8Z"/><path fill="#edf7bd" d="M15.2 -70.8L56.8 -46.8L56.8 -53.8L15.2 -77.8Z"/><path fill="#8fb8c2" d="M62.0 -43.8L122.6 -8.8L122.6 -15.8L62.0 -50.8Z"/><path fill="#8fb8c2" d="M15.2 -54.8L43.0 -38.8L43.0 -45.8L15.2 -61.8Z"/><path fill="#85c79a" d="M48.1 -35.8L105.3 -2.8L105.3 -9.8L48.1 -42.8Z"/><path fill="#edf7bd" d="M27.4 -31.8L82.8 0.2L82.8 -6.8L27.4 -38.8Z"/><path fill="#8fb8c2" d="M88.0 3.2L138.2 32.2L138.2 25.2L88.0 -3.8Z"/><path fill="#8fb8c2" d="M15.2 -22.8L65.5 6.2L65.5 -0.8L15.2 -29.8Z"/><path fill="#85c79a" d="M3.1 -13.8L25.6 -0.8L25.6 -7.8L3.1 -20.8Z"/><path fill="#4e8d9c" d="M3.1 2.2L74.1 43.2L74.1 36.2L3.1 -4.8Z"/><path fill="#4e8d9c" d="M181.9 167.0L200.9 178.0L200.9 144.0L181.9 133.0Z"/><path fill="#3a6775" d="M220.0 167.0L200.9 178.0L200.9 144.0L220.0 133.0Z"/><path fill="#6fa7b4" d="M200.9 122.0L220.0 133.0L200.9 144.0L181.9 133.0Z"/><path fill="#85c79a" d="M154.1 183.0L173.2 194.0L173.2 136.0L154.1 125.0Z"/><path fill="#63ab7c" d="M192.3 183.0L173.2 194.0L173.2 136.0L192.3 125.0Z"/><path fill="#a5d8b5" d="M173.2 114.0L192.3 125.0L173.2 136.0L154.1 125.0Z"/><path fill="#edf7bd" d="M126.4 199.0L145.5 210.0L145.5 126.0L126.4 115.0Z"/><path fill="#cfe08a" d="M164.5 199.0L145.5 210.0L145.5 126.0L164.5 115.0Z"/><path fill="#f6fbdc" d="M145.5 104.0L164.5 115.0L145.5 126.0L126.4 115.0Z"/><path fill="#4e8d9c" d="M-167.2 138v22a46 24 0 0 0 92 0v-22z"/><path fill="#000" fill-opacity=".1" d="M-121.2 184a46 24 0 0 0 46-24v-22a46 24 0 0 1-46 24z"/><ellipse cx="-121.2" cy="138" rx="46" ry="24" fill="#6fa7b4"/><path fill="#85c79a" d="M-167.2 110v22a46 24 0 0 0 92 0v-22z"/><path fill="#000" fill-opacity=".1" d="M-121.2 156a46 24 0 0 0 46-24v-22a46 24 0 0 1-46 24z"/><ellipse cx="-121.2" cy="110" rx="46" ry="24" fill="#a5d8b5"/><path fill="#4e8d9c" d="M-167.2 82v22a46 24 0 0 0 92 0v-22z"/><path fill="#000" fill-opacity=".1" d="M-121.2 128a46 24 0 0 0 46-24v-22a46 24 0 0 1-46 24z"/><ellipse cx="-121.2" cy="82" rx="46" ry="24" fill="#6fa7b4"/><path fill="#123458" d="M-60.6 245.0L17.3 290.0L17.3 252.0L-60.6 207.0Z"/><path fill="#0c2744" d="M95.3 245.0L17.3 290.0L17.3 252.0L95.3 207.0Z"/><path fill="#2d5a80" d="M17.3 162.0L95.3 207.0L17.3 252.0L-60.6 207.0Z"/><path fill="#4e7391" d="M-50.5 241.2L-15.8 261.1L-15.8 257.1L-50.5 237.2Z"/><path fill="#4e7391" d="M-50.5 230.2L-15.8 250.1L-15.8 246.1L-50.5 226.2Z"/><path fill="#85c79a" d="M-7.2 261.1L-0.3 265.1L-0.3 257.1L-7.2 253.1Z"/><path fill="#85c79a" d="M3.2 267.1L10.1 271.1L10.1 263.1L3.2 259.1Z"/><path fill="#123458" d="M-60.6 201.0L17.3 246.0L17.3 208.0L-60.6 163.0Z"/><path fill="#0c2744" d="M95.3 201.0L17.3 246.0L17.3 208.0L95.3 163.0Z"/><path fill="#2d5a80" d="M17.3 118.0L95.3 163.0L17.3 208.0L-60.6 163.0Z"/><path fill="#4e7391" d="M-50.5 197.2L-15.8 217.1L-15.8 213.1L-50.5 193.2Z"/><path fill="#4e7391" d="M-50.5 186.2L-15.8 206.1L-15.8 202.1L-50.5 182.2Z"/><path fill="#85c79a" d="M-7.2 217.1L-0.3 221.1L-0.3 213.1L-7.2 209.1Z"/><path fill="#edf7bd" d="M3.2 223.1L10.1 227.1L10.1 219.1L3.2 215.1Z"/><path fill="#123458" d="M-60.6 157.0L17.3 202.0L17.3 164.0L-60.6 119.0Z"/><path fill="#0c2744" d="M95.3 157.0L17.3 202.0L17.3 164.0L95.3 119.0Z"/><path fill="#2d5a80" d="M17.3 74.0L95.3 119.0L17.3 164.0L-60.6 119.0Z"/><path fill="#4e7391" d="M-50.5 153.2L-15.8 173.1L-15.8 169.1L-50.5 149.2Z"/><path fill="#4e7391" d="M-50.5 142.2L-15.8 162.1L-15.8 158.1L-50.5 138.2Z"/><path fill="#85c79a" d="M-7.2 173.1L-0.3 177.1L-0.3 169.1L-7.2 165.1Z"/><path fill="#85c79a" d="M3.2 179.1L10.1 183.1L10.1 175.1L3.2 171.1Z"/>
+              <g class="float"><rect x="-196" y="-118" width="104" height="76" rx="16" fill="#fbfdf1"/><path d="M-160-98c-9 0-8 6-8 11s-1 7-6 7c5 0 6 2 6 7s-1 11 8 11M-128-98c9 0 8 6 8 11s1 7 6 7c-5 0-6 2-6 7s1 11-8 11" fill="none" stroke="#4e8d9c" stroke-width="5" stroke-linecap="round"/></g>
+              <g class="float float-late"><circle cx="212" cy="-62" r="38" fill="#edf7bd"/><path d="M195-62l12 12 23-24" fill="none" stroke="#123458" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+            </svg>
+          </div>
+        </div>
+        <svg class="wave" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path fill-opacity=".25" d="M0 40C220-10 420 90 700 80S1200 0 1440 50V158H0Z"/><path fill-opacity=".35" d="M0 90C260 120 480 30 760 60S1220 110 1440 20V158H0Z"/><path d="M0 85C240 165 470 150 760 95S1240 60 1440 118V158H0Z"/></svg>
+      </section>
 
-          <ul class="reveal grid gap-6 sm:grid-cols-2 lg:grid-cols-1">
-            <li class="flex gap-4">
-              <svg class="icon mt-0.5 text-teal" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>
-              <div>
-                <p class="font-medium">API development</p>
-                <p class="mt-0.5 text-sm text-muted">ASP.NET Web API and Laravel.</p>
-              </div>
-            </li>
-            <li class="flex gap-4">
-              <svg class="icon mt-0.5 text-teal" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a9 9 0 1 1 16 0M12 14l4-5"/></svg>
-              <div>
-                <p class="font-medium">Backend optimization</p>
-                <p class="mt-0.5 text-sm text-muted">Simpler queries and faster modules.</p>
-              </div>
-            </li>
-            <li class="flex gap-4">
-              <svg class="icon mt-0.5 text-teal" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="6" rx="1.5"/><rect x="14" y="14" width="7" height="6" rx="1.5"/><path d="M10 7h4a3 3 0 0 1 3 3v4"/></svg>
-              <div>
-                <p class="font-medium">Workflow automation</p>
-                <p class="mt-0.5 text-sm text-muted">Approvals, orders, and payroll runs.</p>
-              </div>
-            </li>
-            <li class="flex gap-4">
-              <svg class="icon mt-0.5 text-teal" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3.5 3.5 0 0 1 0 6.5M18 14.5a6 6 0 0 1 3 5.5"/></svg>
-              <div>
-                <p class="font-medium">Team leadership</p>
-                <p class="mt-0.5 text-sm text-muted">Mentoring and code standards.</p>
-              </div>
-            </li>
-          </ul>
-        </section>
+      <!-- Strengths -->
+      <ul class="dash-cells mx-auto grid max-w-6xl px-7 py-8 sm:px-12 lg:grid-cols-4 lg:py-14 xl:px-8">
+        <li data-anim="up" class="flex gap-4 lg:flex-col lg:gap-3">
+          <svg class="icon mt-0.5 text-teal lg:size-7" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>
+          <div>
+            <p class="font-medium">API development</p>
+            <p class="mt-0.5 text-sm text-muted">ASP.NET Web API and Laravel.</p>
+          </div>
+        </li>
+        <li data-anim="up" class="flex gap-4 lg:flex-col lg:gap-3">
+          <svg class="icon mt-0.5 text-teal lg:size-7" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a9 9 0 1 1 16 0M12 14l4-5"/></svg>
+          <div>
+            <p class="font-medium">Backend optimization</p>
+            <p class="mt-0.5 text-sm text-muted">Simpler queries and faster modules.</p>
+          </div>
+        </li>
+        <li data-anim="up" class="flex gap-4 lg:flex-col lg:gap-3">
+          <svg class="icon mt-0.5 text-teal lg:size-7" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="6" rx="1.5"/><rect x="14" y="14" width="7" height="6" rx="1.5"/><path d="M10 7h4a3 3 0 0 1 3 3v4"/></svg>
+          <div>
+            <p class="font-medium">Workflow automation</p>
+            <p class="mt-0.5 text-sm text-muted">Approvals, orders, and payroll runs.</p>
+          </div>
+        </li>
+        <li data-anim="up" class="flex gap-4 lg:flex-col lg:gap-3">
+          <svg class="icon mt-0.5 text-teal lg:size-7" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3.5 3.5 0 0 1 0 6.5M18 14.5a6 6 0 0 1 3 5.5"/></svg>
+          <div>
+            <p class="font-medium">Team leadership</p>
+            <p class="mt-0.5 text-sm text-muted">Mentoring and code standards.</p>
+          </div>
+        </li>
+      </ul>
 
-        <!-- About -->
+      <!-- About -->
+      <div class="m-2 rounded-4xl bg-linear-to-b from-lemon via-lemon/40 to-mint/30 sm:m-4">
         <section id="about" class="mx-auto max-w-6xl px-5 pb-16 pt-16 sm:px-8 lg:pb-24 lg:pt-24">
-          <div class="reveal grid gap-6 md:grid-cols-2 md:items-end md:gap-12">
-            <h2 class="text-4xl leading-tight sm:text-5xl sm:leading-tight">Building systems that scale and perform</h2>
-            <p class="text-lg leading-relaxed text-muted">
+          <div class="grid gap-6 md:grid-cols-2 md:gap-12">
+            <h2 data-anim="rise" class="title text-4xl leading-tight sm:text-5xl sm:leading-tight"><span>Building systems that scale and perform</span></h2>
+            <p data-anim="up" class="text-lg leading-relaxed text-muted">
               I'm a backend-focused full-stack developer with 5+ years of
               experience building APIs in ASP.NET and Laravel. I also lead and
               mentor developers, on teams of up to 10.
@@ -138,19 +148,19 @@
           </div>
 
           <!-- Results -->
-          <ul class="dash-cells reveal mt-12 grid rounded-3xl border border-ink/10 bg-white px-6 shadow-md shadow-ink/5 lg:grid-cols-3 lg:px-0">
-            <li>
-              <p class="font-display text-6xl font-semibold tracking-tighter">90%</p>
+          <ul data-anim="up" class="dash-cells mt-12 grid rounded-3xl border border-ink/10 bg-white px-6 shadow-md shadow-ink/5 lg:grid-cols-3 lg:px-0">
+            <li data-anim="up">
+              <p data-count class="font-display text-6xl font-semibold tabular-nums tracking-tighter">90%</p>
               <p class="mt-3 font-medium">Fewer data inconsistencies</p>
               <p class="mt-0.5 text-sm text-muted">Access management API</p>
             </li>
-            <li>
-              <p class="font-display text-6xl font-semibold tracking-tighter">50%</p>
+            <li data-anim="up">
+              <p data-count class="font-display text-6xl font-semibold tabular-nums tracking-tighter">50%</p>
               <p class="mt-3 font-medium">Shorter approval delays</p>
               <p class="mt-0.5 text-sm text-muted">Multi-approver workflow</p>
             </li>
-            <li>
-              <p class="font-display text-6xl font-semibold tracking-tighter">80%</p>
+            <li data-anim="up">
+              <p data-count class="font-display text-6xl font-semibold tabular-nums tracking-tighter">80%</p>
               <p class="mt-3 font-medium">Less manual order handling</p>
               <p class="mt-0.5 text-sm text-muted">Lazada API integration</p>
             </li>
@@ -161,27 +171,27 @@
       <!-- Experience -->
       <section id="experience" class="m-2 rounded-4xl bg-ink text-cream sm:m-4">
         <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
-          <h2 class="reveal text-4xl leading-tight sm:text-5xl">Work experience</h2>
+          <h2 data-anim="rise" class="title title-dark text-center text-4xl leading-tight sm:text-5xl"><span>Work experience</span></h2>
 
           <!-- Lead Developer -->
-          <article class="reveal mt-14 lg:mt-16">
-            <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+          <article class="mt-14 lg:mt-16">
+            <div data-anim="left" class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
               <h3 class="text-2xl">
                 Lead Developer
                 <span class="block text-lg font-medium text-mint sm:ml-2 sm:inline">Cognitif Incorporated</span>
               </h3>
               <p class="whitespace-nowrap text-sm text-cream/75">Jun 2024 – Present</p>
             </div>
-            <div class="dash-cells mt-5 grid rounded-3xl border border-cream/15 bg-cream/5 px-6 lg:grid-cols-3 lg:px-0">
-              <div>
+            <div data-anim="up" class="dash-cells mt-5 grid rounded-3xl border border-cream/15 bg-cream/5 px-6 lg:grid-cols-3 lg:px-0">
+              <div data-anim="up">
                 <h4 class="font-semibold">Payroll Benefit Distribution</h4>
                 <p class="mt-2 text-sm leading-relaxed text-cream/80">Developed a client-requested service charge module for the payroll system that shares out employee benefits. Each distribution run is processed for a selected payroll cut-off, which makes paying out benefits much simpler.</p>
               </div>
-              <div>
+              <div data-anim="up">
                 <h4 class="font-semibold">Performance Optimization</h4>
                 <p class="mt-2 text-sm leading-relaxed text-cream/80">Created a shared C# function in ASP.NET Web API for looking up employee details, with or without pagination. Reusing it across modules simplified queries and improved performance by <strong class="font-semibold text-lemon">30–40%</strong>.</p>
               </div>
-              <div>
+              <div data-anim="up">
                 <h4 class="font-semibold">Team Leadership &amp; Code Quality</h4>
                 <p class="mt-2 text-sm leading-relaxed text-cream/80">Led a team of 10, and now a team of 4 following a reorganization. Mentoring developers and upholding code standards has raised code quality and led to fewer repeat defects in feature releases.</p>
               </div>
@@ -189,24 +199,24 @@
           </article>
 
           <!-- Backend Developer -->
-          <article class="reveal mt-14 lg:mt-16">
-            <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+          <article class="mt-14 lg:mt-16">
+            <div data-anim="left" class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
               <h3 class="text-2xl">
                 Backend Developer
                 <span class="block text-lg font-medium text-mint sm:ml-2 sm:inline">Cognitif Incorporated</span>
               </h3>
               <p class="whitespace-nowrap text-sm text-cream/75">Jul 2022 – Jun 2024</p>
             </div>
-            <div class="dash-cells mt-5 grid rounded-3xl border border-cream/15 bg-cream/5 px-6 lg:grid-cols-3 lg:px-0">
-              <div>
+            <div data-anim="up" class="dash-cells mt-5 grid rounded-3xl border border-cream/15 bg-cream/5 px-6 lg:grid-cols-3 lg:px-0">
+              <div data-anim="up">
                 <h4 class="font-semibold">Access Management System</h4>
                 <p class="mt-2 text-sm leading-relaxed text-cream/80">Designed a central access management API in ASP.NET Web API to take the place of manual SQL updates, cutting data inconsistencies and human error by <strong class="font-semibold text-lemon">90%</strong>.</p>
               </div>
-              <div>
+              <div data-anim="up">
                 <h4 class="font-semibold">Employee Product Enhancement</h4>
                 <p class="mt-2 text-sm leading-relaxed text-cream/80">Refined the ASP.NET Web API functions behind employee profiles and records, and introduced new APIs that make the product easier to use.</p>
               </div>
-              <div>
+              <div data-anim="up">
                 <h4 class="font-semibold">Workflow Automation</h4>
                 <p class="mt-2 text-sm leading-relaxed text-cream/80">Added multi-approver support for filings to the Workflow Product in ASP.NET Web API. Approval delays dropped by <strong class="font-semibold text-lemon">50%</strong>, and teams can track requests more easily.</p>
               </div>
@@ -214,24 +224,24 @@
           </article>
 
           <!-- Web Developer -->
-          <article class="reveal mt-14 lg:mt-16">
-            <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+          <article class="mt-14 lg:mt-16">
+            <div data-anim="left" class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
               <h3 class="text-2xl">
                 Web Developer
                 <span class="block text-lg font-medium text-mint sm:ml-2 sm:inline">McLink Copy Services</span>
               </h3>
               <p class="whitespace-nowrap text-sm text-cream/75">Jan 2021 – Jul 2022</p>
             </div>
-            <div class="dash-cells mt-5 grid rounded-3xl border border-cream/15 bg-cream/5 px-6 lg:grid-cols-3 lg:px-0">
-              <div>
+            <div data-anim="up" class="dash-cells mt-5 grid rounded-3xl border border-cream/15 bg-cream/5 px-6 lg:grid-cols-3 lg:px-0">
+              <div data-anim="up">
                 <h4 class="font-semibold">Third-Party API Integration</h4>
                 <p class="mt-2 text-sm leading-relaxed text-cream/80">Connected Lazada's API to a Laravel system so orders are processed automatically, cutting manual handling by <strong class="font-semibold text-lemon">80%</strong> and making daily operations more efficient.</p>
               </div>
-              <div>
+              <div data-anim="up">
                 <h4 class="font-semibold">Portal Modernization</h4>
                 <p class="mt-2 text-sm leading-relaxed text-cream/80">Redeveloped the company portal in Laravel, Bootstrap, and jQuery, giving employees a modern interface that is easier to use.</p>
               </div>
-              <div>
+              <div data-anim="up">
                 <h4 class="font-semibold">Backend Reliability</h4>
                 <p class="mt-2 text-sm leading-relaxed text-cream/80">Made the Laravel backend more stable by debugging issues, optimizing code, and resolving problems in production.</p>
               </div>
@@ -242,87 +252,84 @@
 
       <!-- Skills -->
       <section id="skills" class="mx-auto max-w-6xl px-7 py-20 sm:px-12 lg:py-28 xl:px-8">
-        <h2 class="reveal text-center text-4xl leading-tight sm:text-5xl">Skills</h2>
+        <h2 data-anim="rise" class="title text-center text-4xl leading-tight sm:text-5xl"><span>Skills</span></h2>
         <div class="mt-10 lg:mt-14">
-          <div class="dash hidden lg:block" aria-hidden="true"></div>
+          <div data-anim="draw" class="dash hidden lg:block" aria-hidden="true"></div>
           <div class="dash-cells grid lg:grid-cols-2">
-            <div class="reveal">
-              <h3 class="flex items-center gap-2.5 text-lg">
+            <div>
+              <h3 data-anim="up" class="flex items-center gap-2.5 text-lg">
                 <svg class="icon text-teal" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
                 Backend
               </h3>
               <ul class="mt-4 flex flex-wrap gap-2">
-                <li class="skill-tag">ASP.NET Web API</li>
-                <li class="skill-tag">Laravel</li>
+                <li data-anim="pop" class="skill-tag">ASP.NET Web API</li>
+                <li data-anim="pop" class="skill-tag">Laravel</li>
               </ul>
             </div>
-            <div class="reveal">
-              <h3 class="flex items-center gap-2.5 text-lg">
+            <div>
+              <h3 data-anim="up" class="flex items-center gap-2.5 text-lg">
                 <svg class="icon text-teal" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>
                 Programming Languages
               </h3>
               <ul class="mt-4 flex flex-wrap gap-2">
-                <li class="skill-tag">C#</li>
-                <li class="skill-tag">PHP</li>
-                <li class="skill-tag">JavaScript</li>
+                <li data-anim="pop" class="skill-tag">C#</li>
+                <li data-anim="pop" class="skill-tag">PHP</li>
+                <li data-anim="pop" class="skill-tag">JavaScript</li>
               </ul>
             </div>
           </div>
-          <div class="dash" aria-hidden="true"></div>
+          <div data-anim="draw" class="dash" aria-hidden="true"></div>
           <div class="dash-cells grid lg:grid-cols-3">
-            <div class="reveal">
-              <h3 class="flex items-center gap-2.5 text-lg">
+            <div>
+              <h3 data-anim="up" class="flex items-center gap-2.5 text-lg">
                 <svg class="icon text-teal" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
                 Databases
               </h3>
               <ul class="mt-4 flex flex-wrap gap-2">
-                <li class="skill-tag">SQL Server</li>
-                <li class="skill-tag">MySQL</li>
+                <li data-anim="pop" class="skill-tag">SQL Server</li>
+                <li data-anim="pop" class="skill-tag">MySQL</li>
               </ul>
             </div>
-            <div class="reveal">
-              <h3 class="flex items-center gap-2.5 text-lg">
+            <div>
+              <h3 data-anim="up" class="flex items-center gap-2.5 text-lg">
                 <svg class="icon text-teal" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg>
                 Frontend
               </h3>
               <ul class="mt-4 flex flex-wrap gap-2">
-                <li class="skill-tag">Angular</li>
-                <li class="skill-tag">jQuery</li>
-                <li class="skill-tag">HTML</li>
-                <li class="skill-tag">CSS</li>
-                <li class="skill-tag">Bootstrap</li>
-                <li class="skill-tag">Tailwind CSS</li>
+                <li data-anim="pop" class="skill-tag">Angular</li>
+                <li data-anim="pop" class="skill-tag">jQuery</li>
+                <li data-anim="pop" class="skill-tag">HTML</li>
+                <li data-anim="pop" class="skill-tag">CSS</li>
+                <li data-anim="pop" class="skill-tag">Bootstrap</li>
+                <li data-anim="pop" class="skill-tag">Tailwind CSS</li>
               </ul>
             </div>
-            <div class="reveal">
-              <h3 class="flex items-center gap-2.5 text-lg">
+            <div>
+              <h3 data-anim="up" class="flex items-center gap-2.5 text-lg">
                 <svg class="icon text-teal" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
                 Tools
               </h3>
               <ul class="mt-4 flex flex-wrap gap-2">
-                <li class="skill-tag">Git</li>
-                <li class="skill-tag">GitHub</li>
-                <li class="skill-tag">GitLab</li>
-                <li class="skill-tag">Visual Studio</li>
-                <li class="skill-tag">VS Code</li>
-                <li class="skill-tag">Postman</li>
+                <li data-anim="pop" class="skill-tag">Git</li>
+                <li data-anim="pop" class="skill-tag">GitHub</li>
+                <li data-anim="pop" class="skill-tag">GitLab</li>
+                <li data-anim="pop" class="skill-tag">Visual Studio</li>
+                <li data-anim="pop" class="skill-tag">VS Code</li>
+                <li data-anim="pop" class="skill-tag">Postman</li>
               </ul>
             </div>
           </div>
-          <div class="dash hidden lg:block" aria-hidden="true"></div>
+          <div data-anim="draw" class="dash hidden lg:block" aria-hidden="true"></div>
         </div>
       </section>
 
-      <!-- Projects and Contact share one gradient panel -->
-      <div class="m-2 rounded-4xl bg-linear-to-b from-mint/30 via-lemon/50 to-lemon sm:m-4">
-        <!-- Projects -->
-        <section id="projects" class="mx-auto grid max-w-6xl gap-8 px-5 py-20 sm:px-8 md:grid-cols-2 md:gap-12 lg:py-28">
-          <div class="reveal">
-            <h2 class="text-4xl leading-tight sm:text-5xl">Projects</h2>
-            <p class="mt-4 text-lg text-muted">Personal projects outside of work.</p>
-          </div>
+      <!-- Projects -->
+      <section id="projects" class="m-2 rounded-4xl bg-linear-to-b from-mint/30 to-lemon/60 sm:m-4">
+        <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+          <h2 data-anim="rise" class="title text-center text-4xl leading-tight sm:text-5xl"><span>Projects</span></h2>
+          <p data-anim="up" class="mt-5 text-center text-lg text-muted">Personal projects outside of work.</p>
 
-          <article class="reveal rounded-3xl bg-white p-6 shadow-md shadow-ink/5 outline-4 outline-mint sm:p-8">
+          <article data-anim="zoom" class="mx-auto mt-12 max-w-2xl rounded-3xl bg-white p-6 shadow-md shadow-ink/5 outline-4 outline-mint sm:p-8">
             <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
               <h3 class="flex items-center gap-3 text-2xl">
                 <svg class="icon text-teal" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
@@ -340,70 +347,91 @@
               <li class="skill-tag">Tailwind CSS</li>
             </ul>
           </article>
-        </section>
+        </div>
+      </section>
 
-        <div class="dash mx-auto max-w-6xl" aria-hidden="true"></div>
-
-        <!-- Contact -->
-        <section id="contact" class="mx-auto grid max-w-6xl gap-8 px-5 py-20 sm:px-8 md:grid-cols-2 md:gap-12 lg:py-28">
-          <div class="reveal">
-            <h2 class="text-4xl leading-tight sm:text-5xl">Let's work together</h2>
-            <a href="mailto:kasslim749@gmail.com" class="btn btn-primary mt-7">Send me an email</a>
+      <!-- Contact -->
+      <section id="contact" class="sky sky-even relative mt-10 text-center text-cream">
+        <svg class="wave wave-top" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path fill-opacity=".25" d="M0 40C220-10 420 90 700 80S1200 0 1440 50V158H0Z"/><path fill-opacity=".35" d="M0 90C260 120 480 30 760 60S1220 110 1440 20V158H0Z"/><path d="M0 85C240 165 470 150 760 95S1240 60 1440 118V158H0Z"/></svg>
+        <div class="mx-auto max-w-6xl px-7 pb-24 pt-10 sm:px-12 lg:pb-32 lg:pt-14 xl:px-8">
+          <h2 data-anim="rise" class="title title-dark text-4xl leading-tight sm:text-5xl"><span>Let's work together</span></h2>
+          <div data-anim="up" class="mt-8">
+            <a href="mailto:kasslim749@gmail.com" class="btn btn-light">Send me an email</a>
           </div>
-          <ul class="reveal border-t border-ink/20">
-              <li class="border-b border-ink/20">
-                <a href="mailto:kasslim749@gmail.com" class="group flex items-center justify-between gap-4 py-5 transition-colors hover:text-muted">
-                  <span>
-                    <span class="block text-sm text-muted">Email</span>
-                    <span class="block font-medium wrap-anywhere">kasslim749@gmail.com</span>
-                  </span>
-                  <svg class="icon transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </a>
-              </li>
-              <li class="border-b border-ink/20">
-                <a href="https://www.linkedin.com/in/kassandra-lim/" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-4 py-5 transition-colors hover:text-muted">
-                  <span>
-                    <span class="block text-sm text-muted">LinkedIn</span>
-                    <span class="block font-medium wrap-anywhere">kassandra-lim</span>
-                  </span>
-                  <svg class="icon transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </a>
-              </li>
-              <li class="border-b border-ink/20">
-                <a href="https://github.com/keishiiteru" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-4 py-5 transition-colors hover:text-muted">
-                  <span>
-                    <span class="block text-sm text-muted">GitHub</span>
-                    <span class="block font-medium wrap-anywhere">keishiiteru</span>
-                  </span>
-                  <svg class="icon transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </a>
-              </li>
+          <ul class="mt-14 grid gap-4 lg:grid-cols-3">
+            <li data-anim="right">
+              <a href="mailto:kasslim749@gmail.com" class="group flex h-full items-center gap-4 rounded-3xl bg-white px-6 py-5 text-left text-ink shadow-lg shadow-ink/20 outline-offset-4 transition-shadow hover:shadow-xl focus-visible:outline-lemon">
+                <span>
+                  <span class="block text-sm text-muted">Email</span>
+                  <span class="block font-medium wrap-anywhere">kasslim749@gmail.com</span>
+                </span>
+                <svg class="icon ml-auto transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </li>
+            <li data-anim="right">
+              <a href="https://www.linkedin.com/in/kassandra-lim/" target="_blank" rel="noopener noreferrer" class="group flex h-full items-center gap-4 rounded-3xl bg-white px-6 py-5 text-left text-ink shadow-lg shadow-ink/20 outline-offset-4 transition-shadow hover:shadow-xl focus-visible:outline-lemon">
+                <span>
+                  <span class="block text-sm text-muted">LinkedIn</span>
+                  <span class="block font-medium wrap-anywhere">kassandra-lim</span>
+                </span>
+                <svg class="icon ml-auto transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </li>
+            <li data-anim="right">
+              <a href="https://github.com/keishiiteru" target="_blank" rel="noopener noreferrer" class="group flex h-full items-center gap-4 rounded-3xl bg-white px-6 py-5 text-left text-ink shadow-lg shadow-ink/20 outline-offset-4 transition-shadow hover:shadow-xl focus-visible:outline-lemon">
+                <span>
+                  <span class="block text-sm text-muted">GitHub</span>
+                  <span class="block font-medium wrap-anywhere">keishiiteru</span>
+                </span>
+                <svg class="icon ml-auto transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </li>
           </ul>
-        </section>
-      </div>
+        </div>
+      </section>
     </main>
 
     <!-- Footer -->
     <footer class="overflow-hidden pt-12 text-center">
       <p class="font-medium">Kassandra Lim</p>
       <p class="mt-1 px-6 text-sm text-muted">Full-Stack Developer (Backend-Focused) · Dasmariñas, Cavite</p>
-      <p aria-hidden="true" class="mt-10 -mb-[3vw] select-none bg-linear-to-b from-mint to-cream bg-clip-text font-display text-[19vw] font-semibold leading-none tracking-tighter text-transparent">kassandra</p>
+      <p data-anim="wave" aria-hidden="true" class="mt-10 -mb-[3vw] select-none bg-linear-to-b from-mint to-cream bg-clip-text font-display text-[19vw] font-semibold leading-none tracking-tighter text-transparent">kassandra</p>
     </footer>
 
     <script>
+      const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      // Counts a figure such as "90%" up from zero, ending on the original text
+      function countUp(el, delay) {
+        const text = el.textContent;
+        const end = parseInt(text, 10);
+        const start = performance.now() + delay;
+        el.textContent = "0%";
+        requestAnimationFrame(function step(now) {
+          const t = Math.min(Math.max((now - start) / 1200, 0), 1);
+          el.textContent = t < 1 ? Math.round(end * (1 - (1 - t) ** 3)) + "%" : text;
+          if (t < 1) requestAnimationFrame(step);
+        });
+      }
+
+      // Items that scroll into view together appear one after another
       const observer = new IntersectionObserver(
         (entries) => {
-          entries.forEach((e) => {
-            if (e.isIntersecting) {
-              e.target.classList.add("visible");
-              observer.unobserve(e.target);
-            }
-          });
+          entries
+            .filter((e) => e.isIntersecting)
+            .forEach(({ target }, i) => {
+              const delay = Math.min(i, 12) * 70;
+              target.style.setProperty("--delay", delay + "ms");
+              target.classList.add("visible");
+              observer.unobserve(target);
+              const figure = target.querySelector(":scope > [data-count]");
+              if (figure && !reduceMotion) countUp(figure, delay);
+            });
         },
-        { threshold: 0.1 },
+        { threshold: 0.2 },
       );
 
-      document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+      document.querySelectorAll("[data-anim]").forEach((el) => observer.observe(el));
     </script>
   </body>
 </html>
